@@ -1,0 +1,53 @@
+{
+  "name": "sarissa-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo-google-fonts/caveat": "*",
+    "@expo-google-fonts/courgette": "*",
+    "@expo-google-fonts/patrick-hand": "*",
+    "@expo-google-fonts/playfair-display": "*",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/slider": "5.2.1",
+    "@react-navigation/bottom-tabs": "^7.3.10",
+    "@react-navigation/native": "^7.1.6",
+    "@react-navigation/native-stack": "^7.3.10",
+    "axios": "^1.13.2",
+    "expo": "~58.1.2",
+    "expo-audio": "*",
+    "expo-blur": "*",
+    "expo-camera": "*",
+    "expo-clipboard": "*",
+    "expo-constants": "*",
+    "expo-document-picker": "*",
+    "expo-file-system": "*",
+    "expo-font": "*",
+    "expo-haptics": "*",
+    "expo-image-picker": "*",
+    "expo-linear-gradient": "*",
+    "expo-sharing": "*",
+    "expo-status-bar": "*",
+    "expo-video": "*",
+    "lucide-react-native": "^1.90.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "*",
+    "react-native-svg": "15.16.0",
+    "socket.io-client": "^4.8.4",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.1",
+    "typescript": "~6.0.3"
+  }
+}

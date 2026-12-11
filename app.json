@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Sarissa",
+    "slug": "sarissa-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/sarissa-icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/sarissa-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF5F7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sarissa.chat",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sarissa needs access to your camera to take photos, record videos, and make video calls.",
+        "NSMicrophoneUsageDescription": "Sarissa needs access to your microphone to record voice messages and make audio/video calls.",
+        "NSPhotoLibraryUsageDescription": "Sarissa needs access to your photo library to share photos, videos, and update avatars or wallpapers."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/sarissa-icon.png",
+        "backgroundColor": "#FFF5F7"
+      },
+      "package": "com.sarissa.chat",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Sarissa to access your camera to capture photos, videos, and video calls.",
+          "microphonePermission": "Allow Sarissa to access your microphone for video and voice recording.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Sarissa to access your photos to share media and customize your profile or wallpaper."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Sarissa to access your microphone to record voice notes and make calls."
+        }
+      ],
+      "expo-video",
+      "expo-font"
+    ]
+  }
+}
